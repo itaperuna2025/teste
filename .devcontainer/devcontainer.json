@@ -1,0 +1,8 @@
+{
+  "name": "Python com Selenium",
+  "image": "://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/chrome-chromium:1": {}
+  },
+  "postCreateCommand": "pip install selenium webdriver-manager"
+}
